@@ -1,0 +1,12 @@
+{
+  "name": "battrinity",
+  "interface": { "displayName": "Battrinity" },
+  "plugins": [
+    {
+      "name": "battrinity-connect",
+      "source": { "source": "local", "path": "./plugins/battrinity-connect" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

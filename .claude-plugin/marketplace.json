@@ -1,0 +1,12 @@
+{
+  "name": "battrinity",
+  "owner": { "name": "Battrinity" },
+  "metadata": { "description": "Shortcuts for the local Battrinity research workbench." },
+  "plugins": [
+    {
+      "name": "battrinity-connect",
+      "source": "./plugins/battrinity-connect",
+      "description": "Open your local Battrinity research workbench with Claude Code selected."
+    }
+  ]
+}
